@@ -1,0 +1,41 @@
+/* se creo un body que permite modificar el cuerpo de la pagina*/
+
+body{
+    background-color: rgb(206, 186, 186);
+    font-family: Arial, sans-serif;
+} 
+
+.card{
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #e7cece;
+  border-radius: 12px;
+  background: rgb(230, 190, 190);
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+} 
+
+.card img{
+    margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.acciones {
+  margin-top: 15px;
+} 
+/* prpiedades del boton*/
+button {
+  padding: 8px 14px;
+  margin: 0 5px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+}
+
+/* Cuando estemos en el boton se cambiara su color*/
+button:hover {
+  background: #eaeaea;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title> 
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body> 
+     <!--Se crea la clase de card y se coloma la imagen  -->
+   <div class="card">
+    <img src="assets/imgs/joshua-woroniecki-lzh3hPtJz9c-unsplash.jpg"alt="laptod gamer" width="200" > 
+     
+     <!-- coloque mensajes para que se muestren en la pantalla -->
+    <h2> Computadora Gamer </h2>
+    <p> Precio unitario: $<span id="precio">200570</span></p> 
+    <p> Cantidad: <span id="cantidad">1</span></p> 
+    <p> Total a Pagar: $<span id="total">200570</span></p> 
+    
+        <!--Se creo la clase de botones que nos permiten aumentar o disminur la cantidad y el precio del producto-->
+     <div class="Acciones"> 
+     <button onclick="disminuir()">-</button>   
+     <button onclick="incrementar()">+</button>   
+     </div> 
+   </div>  
+
+   <!--Vincule los scripts al html-->
+  <script src="assets/js/scripts.js"></script>
+  
+</body> 
+</html>
